@@ -1,8 +1,3 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-
-// src/App.jsx
 const Header = ({ course }) => <h1>{course}</h1>;
 
 const Part = ({ name, exercises }) => <p>{name} {exercises}</p>;
